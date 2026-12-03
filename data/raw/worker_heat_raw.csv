@@ -1,0 +1,1201 @@
+record_id,data_origin,climate_profile,hour_of_day,temperature_c,relative_humidity_pct,wind_speed_kmh,solar_radiation_wm2,sun_exposure,work_intensity,estimated_metabolic_w,clothing_category,clothing_caf_c,worker_acclimatisation,heat_index_c,heat_risk_category,label_basis
+SYN-0001,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.0,70.0,10.9,142.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,23.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0002,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.4,40.1,4.5,110.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,30.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0003,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.9,83.0,8.0,123.5,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,58.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0004,SYNTHETIC_DEV_ONLY,Arid_Desert,12,38.8,33.9,14.9,880.1,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,42.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0005,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.2,27.9,19.9,599.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,48.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0006,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.5,91.3,12.2,125.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,47.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0007,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.3,79.4,16.6,216.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,62.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0008,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.3,63.1,24.5,289.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,34.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0009,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.7,36.9,16.9,332.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0010,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.9,30.0,14.5,304.3,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,41.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0011,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.1,91.2,7.9,107.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,45.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0012,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.0,71.3,22.9,695.1,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,59.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0013,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.2,84.2,5.1,141.5,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,36.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0014,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.6,31.8,15.0,321.7,Partial Shade,Heavy,415,Impermeable Suit,10.0,Unacclimatised,43.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0015,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.5,23.7,20.7,604.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,43.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0016,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.2,72.1,7.5,143.9,Partial Shade,Light,180,Cotton Coveralls,1.0,Unacclimatised,23.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0017,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.0,35.4,21.4,616.1,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0018,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.9,62.5,15.9,338.9,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,35.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0019,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.0,43.3,8.1,49.6,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,27.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0020,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.5,85.0,21.8,398.2,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,48.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0021,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.1,29.7,12.4,425.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,43.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0022,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.9,77.9,8.6,125.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,54.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0023,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.4,32.1,5.8,824.0,Direct Sun,Light,180,Impermeable Suit,10.0,Unacclimatised,51.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0024,SYNTHETIC_DEV_ONLY,Arid_Desert,8,32.9,38.0,19.6,304.8,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,33.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0025,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.1,84.9,23.9,526.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,51.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0026,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.2,24.1,9.6,404.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,46.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0027,SYNTHETIC_DEV_ONLY,Arid_Desert,8,31.5,33.8,19.5,244.7,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,30.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0028,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.6,73.1,17.5,154.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,25.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0029,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.0,30.0,20.7,463.3,Direct Sun,Heavy,415,Impermeable Suit,10.0,Unacclimatised,45.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0030,SYNTHETIC_DEV_ONLY,Arid_Desert,14,42.9,24.3,20.8,755.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,45.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0031,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.3,66.1,23.8,259.8,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,32.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0032,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.3,30.4,14.0,457.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,35.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0033,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.0,74.8,21.1,517.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,66.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0034,SYNTHETIC_DEV_ONLY,Arid_Desert,16,42.3,27.1,12.0,421.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,46.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0035,SYNTHETIC_DEV_ONLY,Arid_Desert,14,42.1,25.3,13.9,619.6,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,44.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0036,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.5,29.9,5.9,725.2,Shaded,Moderate,300,Impermeable Suit,10.0,Partial,38.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0037,SYNTHETIC_DEV_ONLY,Arid_Desert,8,35.2,41.3,19.9,199.0,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,38.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0038,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.3,58.9,23.3,209.0,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,35.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0039,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.8,80.9,9.3,497.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,51.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0040,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,35.2,77.0,23.6,651.7,Shaded,Light,180,Double-Layer PPE,3.0,Acclimatised,55.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0041,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.0,65.0,13.6,581.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,28.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0042,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.0,33.7,13.4,586.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,35.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0043,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.8,91.8,16.8,138.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,48.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0044,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.5,76.1,8.6,828.6,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Partial,60.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0045,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.9,70.6,10.5,743.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,54.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0046,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,27.5,69.7,27.1,427.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,29.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0047,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.3,90.1,17.8,111.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,46.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0048,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.1,63.1,19.9,109.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,28.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0049,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.2,78.6,25.5,47.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,25.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0050,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.3,43.1,16.0,157.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,31.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0051,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.7,59.0,25.7,857.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0052,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.6,80.2,9.5,124.5,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,54.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0053,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.5,69.6,21.3,140.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,23.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0054,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.4,35.1,17.9,465.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,38.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0055,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,34.5,83.9,23.1,493.1,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,56.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0056,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,31.4,82.6,12.4,415.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,43.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0057,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.3,32.6,14.7,551.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,49.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0058,SYNTHETIC_DEV_ONLY,Arid_Desert,10,36.4,31.4,9.9,575.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0059,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.8,37.4,10.3,274.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,44.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0060,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.4,37.4,8.3,379.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0061,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,31.6,89.8,18.6,289.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,47.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0062,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,37.6,77.7,12.5,564.5,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,67.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0063,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.0,65.8,23.7,146.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,30.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0064,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.1,86.0,21.1,147.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0065,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.9,71.8,27.2,228.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,26.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0066,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.8,59.3,24.3,412.9,Shaded,Light,180,Cotton Coveralls,1.0,Acclimatised,36.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0067,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.7,58.4,13.2,764.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,33.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0068,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.0,64.2,10.2,450.2,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,31.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0069,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.1,64.2,8.0,222.7,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,33.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0070,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.4,58.0,18.1,596.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0071,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.1,32.7,17.7,545.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,38.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0072,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.8,51.8,10.3,446.9,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0073,SYNTHETIC_DEV_ONLY,Arid_Desert,6,29.9,44.0,6.3,48.9,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,30.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0074,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.3,73.5,22.9,634.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,46.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0075,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.2,78.1,26.9,33.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,22.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0076,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,28.6,65.6,26.0,347.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,31.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0077,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.5,63.9,19.8,227.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,30.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0078,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.2,31.4,9.2,671.8,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,44.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0079,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.0,35.6,15.9,617.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0080,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.5,81.8,10.8,286.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,36.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0081,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.2,75.7,15.3,248.8,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,50.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0082,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.4,41.8,19.5,133.4,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,30.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0083,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.3,27.9,9.0,948.7,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,46.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0084,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.9,74.0,8.1,614.1,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,48.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0085,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,23.4,73.1,13.1,50.9,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,23.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0086,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.4,52.6,14.0,861.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,35.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0087,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.4,73.0,5.5,816.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,66.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0088,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,29.8,63.4,26.1,755.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,33.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0089,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.2,64.6,27.6,225.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0090,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,27.7,67.3,23.4,246.0,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,29.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0091,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.1,64.8,20.5,600.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,34.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0092,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.2,56.7,10.2,840.4,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,34.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0093,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.5,82.1,12.2,315.2,Partial Shade,Heavy,415,Impermeable Suit,10.0,Acclimatised,55.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0094,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.3,39.1,19.7,301.4,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,34.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0095,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.9,35.1,5.3,870.8,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0096,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,37.2,74.4,11.0,424.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,62.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0097,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,33.1,63.5,22.4,372.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,41.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0098,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.8,27.7,9.8,202.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0099,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.6,55.2,7.7,451.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0100,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.8,28.1,16.0,913.3,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,47.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0101,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.5,76.0,23.3,698.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,60.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0102,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.0,88.3,15.9,157.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,36.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0103,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.8,59.5,19.3,128.0,Shaded,Moderate,300,Cotton Coveralls,1.0,Acclimatised,32.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0104,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.9,84.0,17.9,424.4,Partial Shade,Light,180,Cotton Coveralls,1.0,Unacclimatised,49.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0105,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.8,74.4,18.8,46.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,23.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0106,SYNTHETIC_DEV_ONLY,Arid_Desert,8,34.4,41.9,10.6,256.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,36.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0107,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.6,84.1,20.3,126.2,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,48.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0108,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,33.7,76.3,12.5,113.9,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,48.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0109,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.7,62.9,8.4,672.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0110,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.4,71.9,21.4,137.2,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,25.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0111,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,28.4,91.5,7.6,125.4,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0112,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.0,65.1,20.4,296.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,36.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0113,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.7,76.7,6.9,836.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,71.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0114,SYNTHETIC_DEV_ONLY,Arid_Desert,7,33.3,43.3,5.7,110.8,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,35.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0115,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.1,30.0,17.8,110.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,37.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0116,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.7,79.8,27.7,42.4,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,23.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0117,SYNTHETIC_DEV_ONLY,Arid_Desert,11,39.8,29.8,9.8,542.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,42.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0118,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.0,27.1,14.7,751.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,45.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0119,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.2,54.4,6.7,791.1,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,38.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0120,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.6,85.8,7.8,105.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,45.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0121,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.2,53.1,15.5,729.1,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,37.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0122,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,27.2,70.6,15.1,443.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,29.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0123,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,28.3,60.5,26.3,408.2,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,30.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0124,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.0,76.0,23.2,131.9,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,42.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0125,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,32.8,75.8,10.9,208.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,45.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0126,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.0,31.1,17.7,663.1,Partial Shade,Heavy,415,Impermeable Suit,10.0,Unacclimatised,43.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0127,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.0,53.8,26.4,444.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,35.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0128,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,32.6,81.7,15.8,610.9,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,47.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0129,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,27.0,66.3,9.5,350.4,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,28.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0130,SYNTHETIC_DEV_ONLY,Arid_Desert,8,34.3,33.6,5.5,249.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0131,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.3,68.4,20.9,133.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,24.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0132,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,21.6,73.0,10.6,34.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,21.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0133,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.7,85.5,9.4,263.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,38.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0134,SYNTHETIC_DEV_ONLY,Arid_Desert,12,38.5,34.7,19.5,796.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,42.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0135,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,30.8,86.7,23.0,40.9,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,42.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0136,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.8,30.7,11.1,700.3,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,45.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0137,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.0,69.2,23.1,119.2,Shaded,Heavy,415,Double-Layer PPE,3.0,Acclimatised,25.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0138,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.6,35.3,17.7,550.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,36.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0139,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.4,59.6,20.1,945.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,40.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0140,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,37.4,76.1,16.2,715.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,64.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0141,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.6,92.4,6.7,133.8,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,44.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0142,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.8,29.2,7.4,806.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,50.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0143,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,32.9,79.4,5.7,281.4,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,47.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0144,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.0,83.1,17.9,404.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,49.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0145,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.5,60.7,20.4,916.0,Shaded,Moderate,300,Standard Work Clothes,0.0,Partial,34.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0146,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,35.3,82.4,12.4,535.5,Shaded,Moderate,300,Cotton Coveralls,1.0,Partial,59.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0147,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,31.9,88.5,19.0,278.7,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,47.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0148,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.9,36.9,10.2,721.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0149,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.1,30.0,19.9,501.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,54.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0150,SYNTHETIC_DEV_ONLY,Arid_Desert,8,34.6,40.9,18.6,216.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,36.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0151,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,36.0,75.6,13.5,520.8,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,58.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0152,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,34.6,55.4,12.2,484.1,Direct Sun,Light,180,Double-Layer PPE,3.0,Unacclimatised,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0153,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.1,34.1,10.7,617.4,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,35.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0154,SYNTHETIC_DEV_ONLY,Arid_Desert,10,36.6,34.4,19.0,414.1,Shaded,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0155,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.5,88.7,12.3,33.4,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,35.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0156,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,31.3,57.6,12.3,740.2,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,34.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0157,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.2,70.2,10.7,34.8,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,25.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0158,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,31.5,78.3,13.0,437.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0159,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,24.1,75.8,21.8,37.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,24.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0160,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,29.7,63.2,7.5,389.2,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,32.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0161,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,29.4,94.8,9.8,32.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,40.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0162,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.2,36.9,6.4,119.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,40.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0163,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.5,74.8,7.6,282.4,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,51.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0164,SYNTHETIC_DEV_ONLY,Arid_Desert,6,29.0,40.1,11.2,47.8,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,28.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0165,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,31.6,81.9,10.2,146.2,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,43.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0166,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.5,77.9,14.5,768.7,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,61.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0167,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.4,67.7,7.8,275.7,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,26.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0168,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.4,80.2,22.3,675.4,Direct Sun,Heavy,415,Impermeable Suit,10.0,Unacclimatised,54.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0169,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.0,29.1,18.4,416.9,Shaded,Light,180,Double-Layer PPE,3.0,Partial,44.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0170,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,27.4,87.4,17.3,38.9,Shaded,Light,180,Cotton Coveralls,1.0,Partial,31.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0171,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.4,73.7,7.6,600.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,50.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0172,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.2,68.4,18.4,227.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,26.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0173,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.5,52.1,7.6,650.5,Partial Shade,Light,180,Double-Layer PPE,3.0,Unacclimatised,33.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0174,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,35.1,71.2,15.3,455.3,Shaded,Heavy,415,Cotton Coveralls,1.0,Partial,51.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0175,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.3,31.5,21.7,145.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0176,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.1,73.7,16.6,619.2,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,66.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0177,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.2,77.9,17.2,500.5,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,56.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0178,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.8,61.2,8.8,385.0,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0179,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.4,29.6,21.1,646.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,43.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0180,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.3,62.0,17.7,513.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,28.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0181,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,32.1,60.0,6.9,600.4,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,37.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0182,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.1,35.5,4.5,151.6,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,39.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0183,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.6,54.2,7.3,747.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,32.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0184,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,31.0,64.9,27.5,529.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,36.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0185,SYNTHETIC_DEV_ONLY,Arid_Desert,10,36.6,30.7,4.9,620.1,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,37.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0186,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.4,34.6,7.4,538.0,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,46.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0187,SYNTHETIC_DEV_ONLY,Arid_Desert,7,33.3,40.1,21.4,111.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0188,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.3,58.9,24.6,372.0,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0189,SYNTHETIC_DEV_ONLY,Arid_Desert,12,38.6,31.1,10.5,692.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,40.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0190,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.8,54.8,8.1,361.5,Shaded,Heavy,415,Double-Layer PPE,3.0,Partial,35.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0191,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.2,28.5,4.8,425.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,46.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0192,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.5,70.6,9.6,315.5,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,25.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0193,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,34.0,53.6,16.4,495.0,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,39.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0194,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.6,62.2,11.8,275.1,Shaded,Heavy,415,Cotton Coveralls,1.0,Partial,34.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0195,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.4,57.0,19.6,892.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0196,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.7,71.7,15.2,122.9,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,24.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0197,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.3,57.6,10.6,235.2,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,29.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0198,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.4,69.3,19.7,707.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,59.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0199,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.1,31.5,21.5,463.8,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0200,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.8,82.3,18.7,576.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,57.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0201,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.7,78.3,10.5,141.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,54.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0202,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.4,33.9,14.1,343.1,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,37.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0203,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.9,50.3,8.2,589.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,36.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0204,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.8,73.9,25.3,253.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,26.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0205,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.7,30.8,17.0,463.5,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,44.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0206,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.6,27.3,17.5,903.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,45.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0207,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.8,37.3,13.8,638.9,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0208,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.3,32.0,8.6,546.1,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Partial,38.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0209,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.6,32.5,18.9,516.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,52.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0210,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.3,73.0,12.3,624.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,57.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0211,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.5,36.2,5.1,420.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,40.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0212,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.0,60.2,26.2,115.8,Partial Shade,Light,180,Impermeable Suit,10.0,Acclimatised,29.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0213,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.5,76.7,18.3,306.1,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Partial,61.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0214,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.2,66.9,17.6,129.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,32.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0215,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,27.8,63.2,13.2,388.1,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,29.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0216,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.9,55.3,17.3,753.3,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0217,SYNTHETIC_DEV_ONLY,Arid_Desert,12,39.4,25.5,7.9,614.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,40.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0218,SYNTHETIC_DEV_ONLY,Arid_Desert,13,40.3,27.6,17.8,865.1,Shaded,Heavy,415,Impermeable Suit,10.0,Acclimatised,42.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0219,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.3,77.2,12.1,835.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,70.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0220,SYNTHETIC_DEV_ONLY,Arid_Desert,8,35.2,37.1,6.3,314.0,Partial Shade,Light,180,Impermeable Suit,10.0,Acclimatised,36.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0221,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.7,51.8,11.1,628.9,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,38.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0222,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.9,41.2,17.8,49.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,31.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0223,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,37.6,76.9,9.6,402.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,66.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0224,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.3,36.0,18.7,284.2,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,33.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0225,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.4,39.2,13.4,491.8,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,44.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0226,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.1,31.0,4.8,356.3,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,45.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0227,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,34.3,74.3,19.3,759.3,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0228,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,29.1,94.7,15.6,34.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,39.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0229,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.0,80.2,8.6,571.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,48.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0230,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.8,58.4,10.6,305.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,34.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0231,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.9,74.8,26.1,140.0,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,26.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0232,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.6,77.0,10.9,718.1,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,57.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0233,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.8,84.5,12.0,123.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,58.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0234,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.0,54.9,9.4,471.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,37.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0235,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.1,64.5,27.3,683.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,31.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0236,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.8,29.2,20.0,315.4,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,40.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0237,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,24.7,74.1,24.5,36.4,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,25.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0238,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.8,32.9,20.4,551.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,50.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0239,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.2,66.0,6.4,294.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,32.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0240,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.8,36.5,18.7,342.4,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,34.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0241,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.5,34.2,19.3,274.9,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,40.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0242,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,30.9,50.8,9.8,768.9,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,32.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0243,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.7,23.9,20.2,698.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,51.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0244,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.3,66.1,22.6,584.8,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,60.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0245,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.2,88.2,15.8,149.2,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,37.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0246,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.8,36.5,13.0,156.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,43.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0247,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.3,65.0,27.3,117.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0248,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,34.5,76.4,12.2,867.4,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,52.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0249,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.3,31.8,17.3,702.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,46.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0250,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,28.6,84.5,13.5,131.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,34.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0251,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.8,59.4,6.3,491.8,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,41.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0252,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.3,30.4,7.1,456.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,48.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0253,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.4,76.1,9.8,451.5,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,47.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0254,SYNTHETIC_DEV_ONLY,Arid_Desert,10,34.9,33.3,19.1,483.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,35.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0255,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.2,54.0,26.8,440.5,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,33.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0256,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.4,59.3,11.3,362.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,35.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0257,SYNTHETIC_DEV_ONLY,Arid_Desert,15,44.2,25.3,17.8,398.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,49.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0258,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.2,75.2,15.0,128.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,26.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0259,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,33.0,79.9,16.4,133.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,48.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0260,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.2,78.3,17.1,206.3,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,60.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0261,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,23.9,76.5,20.2,50.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,24.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0262,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.0,27.2,16.4,556.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,52.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0263,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.6,64.7,8.3,246.2,Shaded,Light,180,Double-Layer PPE,3.0,Partial,25.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0264,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,32.8,83.2,14.9,476.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,49.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0265,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,30.1,86.2,21.1,44.6,Partial Shade,Light,180,Double-Layer PPE,3.0,Partial,39.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0266,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.4,67.8,15.4,251.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,26.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0267,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,33.8,76.7,8.7,802.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,49.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0268,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.0,64.8,23.6,130.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0269,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,39.9,68.9,12.4,608.4,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,70.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0270,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.3,65.4,19.0,277.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0271,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.2,68.7,9.0,242.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,26.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0272,SYNTHETIC_DEV_ONLY,Arid_Desert,14,42.7,24.5,7.4,743.9,Partial Shade,Moderate,300,Impermeable Suit,10.0,Acclimatised,45.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0273,SYNTHETIC_DEV_ONLY,Arid_Desert,12,42.3,30.5,12.9,835.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,48.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0274,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.9,32.2,8.9,130.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0275,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.0,71.5,10.1,653.8,Shaded,Heavy,415,Double-Layer PPE,3.0,Acclimatised,63.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0276,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.9,60.6,8.3,888.4,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,39.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0277,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.0,73.8,21.4,525.4,Partial Shade,Light,180,Double-Layer PPE,3.0,Acclimatised,56.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0278,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,35.0,77.3,16.7,290.7,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,54.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0279,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.7,57.8,12.4,662.7,Shaded,Heavy,415,Impermeable Suit,10.0,Partial,38.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0280,SYNTHETIC_DEV_ONLY,Arid_Desert,8,35.1,41.0,20.5,315.7,Shaded,Light,180,Cotton Coveralls,1.0,Acclimatised,37.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0281,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.9,29.9,19.2,243.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0282,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.6,91.4,6.8,129.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,43.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0283,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.1,78.5,8.0,50.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,25.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0284,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.3,57.8,10.7,685.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,33.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0285,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.8,82.2,5.9,104.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,48.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0286,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.0,33.4,11.7,948.3,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,49.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0287,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.7,85.1,12.1,152.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,41.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0288,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.0,32.5,4.0,760.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,46.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0289,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.0,28.6,19.5,279.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0290,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.7,43.9,6.5,144.6,Partial Shade,Light,180,Cotton Coveralls,1.0,Partial,31.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0291,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.3,27.7,7.0,595.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,50.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0292,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,34.1,51.6,8.2,860.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0293,SYNTHETIC_DEV_ONLY,Arid_Desert,9,34.2,32.1,14.0,402.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,34.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0294,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.4,82.9,19.2,347.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,47.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0295,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.1,75.8,23.6,472.5,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,58.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0296,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.8,74.7,13.9,787.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,52.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0297,SYNTHETIC_DEV_ONLY,Arid_Desert,6,31.5,41.0,9.2,45.8,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,31.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0298,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,34.5,50.8,12.8,644.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0299,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.1,65.8,7.5,140.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0300,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.9,88.7,10.9,142.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,40.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0301,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.3,36.6,13.3,295.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,33.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0302,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.1,80.7,5.6,293.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,62.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0303,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.9,72.4,7.2,149.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,25.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0304,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.3,55.8,17.2,302.0,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,36.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0305,SYNTHETIC_DEV_ONLY,Arid_Desert,8,35.0,41.7,14.0,306.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0306,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.2,57.0,14.2,641.4,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,30.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0307,SYNTHETIC_DEV_ONLY,Arid_Desert,12,38.7,30.1,9.1,893.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,40.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0308,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.0,75.6,9.6,480.8,Shaded,Light,180,Cotton Coveralls,1.0,Acclimatised,67.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0309,SYNTHETIC_DEV_ONLY,Arid_Desert,8,31.3,37.3,8.2,237.8,Partial Shade,Light,180,Impermeable Suit,10.0,Acclimatised,30.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0310,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.8,60.8,8.3,779.7,Direct Sun,Moderate,300,Impermeable Suit,10.0,Unacclimatised,39.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0311,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.8,27.8,8.2,298.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0312,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.9,73.6,14.7,133.7,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,25.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0313,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.3,76.9,20.8,588.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,60.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0314,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.5,68.9,16.3,122.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,23.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0315,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.1,41.9,18.9,140.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,30.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0316,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.8,77.3,9.9,946.5,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,58.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0317,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,25.9,62.8,23.5,316.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,26.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0318,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.2,77.0,16.1,340.8,Partial Shade,Light,180,Impermeable Suit,10.0,Acclimatised,59.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0319,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.9,51.7,24.6,880.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,38.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0320,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.2,73.3,18.0,216.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,49.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0321,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.2,43.2,15.7,41.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,30.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0322,SYNTHETIC_DEV_ONLY,Arid_Desert,12,39.2,34.3,13.5,816.2,Partial Shade,Light,180,Impermeable Suit,10.0,Partial,43.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0323,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,37.0,73.0,22.3,769.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,60.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0324,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.0,29.9,21.8,129.9,Partial Shade,Light,180,Impermeable Suit,10.0,Acclimatised,39.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0325,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,26.6,69.9,26.2,304.1,Shaded,Light,180,Cotton Coveralls,1.0,Unacclimatised,27.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0326,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.3,82.9,8.3,561.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,64.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0327,SYNTHETIC_DEV_ONLY,Arid_Desert,17,39.4,36.9,14.1,263.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,45.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0328,SYNTHETIC_DEV_ONLY,Arid_Desert,7,29.7,41.1,4.4,126.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,29.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0329,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,27.9,72.9,13.1,198.6,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,30.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0330,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.5,92.0,12.5,104.1,Direct Sun,Light,180,Impermeable Suit,10.0,Partial,39.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0331,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.0,80.2,11.0,140.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,52.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0332,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.7,71.8,12.5,217.4,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,26.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0333,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.3,73.2,23.8,43.8,Partial Shade,Light,180,Double-Layer PPE,3.0,Acclimatised,22.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0334,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.9,77.1,9.7,151.4,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,24.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0335,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,34.9,70.3,18.2,714.8,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0336,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,33.3,62.3,16.8,725.0,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,41.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0337,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.4,55.8,15.9,438.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,36.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0338,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.3,31.1,17.2,655.0,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,38.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0339,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,32.7,82.4,8.1,303.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,48.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0340,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.8,82.2,15.3,275.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,57.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0341,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.4,80.2,6.7,295.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,35.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0342,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.6,26.3,19.2,349.8,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,40.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0343,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.6,51.7,14.4,546.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,38.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0344,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.1,75.7,17.7,412.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,54.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0345,SYNTHETIC_DEV_ONLY,Arid_Desert,14,42.2,25.5,13.4,781.2,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,45.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0346,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.6,91.1,5.7,132.4,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0347,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.6,38.8,7.0,110.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,39.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0348,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,34.3,84.1,20.8,340.7,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,56.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0349,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,31.5,61.4,26.2,493.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,36.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0350,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.8,86.1,19.4,309.3,Shaded,Heavy,415,Cotton Coveralls,1.0,Partial,38.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0351,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,31.6,58.9,20.4,662.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,35.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0352,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.2,53.9,25.6,354.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0353,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.3,92.9,10.9,48.4,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,35.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0354,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.7,33.7,18.9,457.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,42.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0355,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.5,78.1,12.1,202.8,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,53.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0356,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.3,38.1,4.5,109.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,43.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0357,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.4,76.7,13.8,243.9,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,48.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0358,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.4,59.5,18.9,714.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,35.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0359,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.4,86.6,15.9,50.8,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0360,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.5,62.1,27.3,834.9,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,36.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0361,SYNTHETIC_DEV_ONLY,Arid_Desert,9,34.1,39.3,9.5,469.0,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,35.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0362,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,32.3,78.4,14.9,542.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,44.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0363,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.6,71.8,10.7,522.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,66.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0364,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.6,79.5,10.7,321.1,Partial Shade,Light,180,Double-Layer PPE,3.0,Unacclimatised,63.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0365,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.0,60.3,21.9,825.2,Shaded,Moderate,300,Double-Layer PPE,3.0,Acclimatised,37.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0366,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,23.9,79.9,24.0,38.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,24.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0367,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.1,64.7,24.5,754.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,34.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0368,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.0,68.1,26.8,152.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,32.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0369,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.9,73.9,10.0,694.4,Shaded,Moderate,300,Standard Work Clothes,0.0,Partial,60.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0370,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.0,59.6,17.0,601.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,34.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0371,SYNTHETIC_DEV_ONLY,Arid_Desert,8,35.2,36.6,21.8,303.7,Shaded,Light,180,Standard Work Clothes,0.0,Partial,36.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0372,SYNTHETIC_DEV_ONLY,Arid_Desert,13,41.5,33.4,9.6,609.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,48.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0373,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.4,31.3,6.3,744.9,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,51.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0374,SYNTHETIC_DEV_ONLY,Arid_Desert,14,42.8,25.3,4.3,587.2,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,46.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0375,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,26.4,70.5,12.9,312.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,26.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0376,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.3,80.6,15.0,496.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,49.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0377,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.2,84.9,22.4,122.3,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,47.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0378,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.2,24.8,16.8,583.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,44.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0379,SYNTHETIC_DEV_ONLY,Arid_Desert,15,44.2,30.1,15.8,396.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,52.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0380,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,37.7,70.2,18.0,591.4,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,61.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0381,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.6,64.6,8.3,282.7,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,31.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0382,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,28.6,70.1,27.4,358.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,31.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0383,SYNTHETIC_DEV_ONLY,Arid_Desert,17,40.4,30.7,4.0,277.0,Shaded,Heavy,415,Cotton Coveralls,1.0,Acclimatised,44.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0384,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.9,36.5,5.8,113.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0385,SYNTHETIC_DEV_ONLY,Arid_Desert,6,31.1,40.6,16.2,40.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,31.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0386,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.5,73.4,27.0,228.4,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,26.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0387,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,37.6,73.3,12.3,895.8,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,63.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0388,SYNTHETIC_DEV_ONLY,Arid_Desert,17,39.5,37.2,19.2,208.5,Shaded,Moderate,300,Double-Layer PPE,3.0,Partial,45.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0389,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.7,27.1,4.5,557.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,45.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0390,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,35.0,70.8,11.0,842.9,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,50.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0391,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.2,63.1,19.6,620.5,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,33.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0392,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.5,85.8,23.8,202.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,49.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0393,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.5,85.1,9.6,313.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,37.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0394,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.3,43.1,12.1,149.7,Direct Sun,Light,180,Impermeable Suit,10.0,Partial,31.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0395,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.1,35.4,13.9,147.8,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,30.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0396,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,28.1,66.3,13.5,443.3,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,30.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0397,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.6,54.4,16.0,623.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0398,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.1,72.8,5.9,539.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,65.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0399,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.6,69.4,21.2,444.0,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,52.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0400,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,30.6,93.4,16.2,47.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,44.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0401,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,29.0,85.5,22.8,48.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,36.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0402,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.4,58.9,8.3,550.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,35.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0403,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.1,59.0,27.2,313.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,34.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0404,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.2,55.0,24.9,704.7,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,38.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0405,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.5,68.2,8.9,563.4,Shaded,Light,180,Standard Work Clothes,0.0,Partial,33.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0406,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.0,76.5,14.1,264.8,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,46.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0407,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.3,63.2,6.3,417.7,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,34.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0408,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.6,30.8,5.1,581.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0409,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.7,30.9,19.6,571.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,51.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0410,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.6,59.5,14.4,492.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,32.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0411,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.6,33.6,18.1,300.9,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0412,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,35.0,50.0,21.9,548.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,40.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0413,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.5,48.4,12.1,569.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,34.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0414,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.3,40.2,4.9,50.1,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,27.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0415,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,28.4,63.3,17.6,778.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,30.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0416,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.4,91.4,17.6,118.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0417,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.1,73.5,11.3,44.4,Shaded,Light,180,Impermeable Suit,10.0,Partial,22.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0418,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,37.4,80.0,12.3,783.5,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,68.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0419,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.6,53.7,20.3,703.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,36.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0420,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.0,48.7,20.7,723.3,Shaded,Moderate,300,Double-Layer PPE,3.0,Acclimatised,34.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0421,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.2,62.7,26.7,286.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,36.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0422,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.4,39.5,5.3,48.0,Shaded,Moderate,300,Standard Work Clothes,0.0,Partial,28.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0423,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,32.7,79.7,15.2,683.4,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,46.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0424,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.3,28.4,18.2,580.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,43.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0425,SYNTHETIC_DEV_ONLY,Arid_Desert,13,40.8,25.7,17.4,876.3,Partial Shade,Moderate,300,Impermeable Suit,10.0,Acclimatised,42.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0426,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.3,65.5,27.1,98.7,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,34.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0427,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.5,63.0,12.7,858.8,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,36.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0428,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,24.8,66.7,24.4,219.4,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,25.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0429,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.3,51.5,20.8,678.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,37.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0430,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.0,26.5,15.2,456.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,43.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0431,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.3,56.4,23.8,623.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,34.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0432,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.1,61.9,9.0,426.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Partial,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0433,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,36.4,72.2,6.6,574.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,57.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0434,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.8,76.2,24.7,136.1,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,26.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0435,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.0,30.5,13.7,687.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,49.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0436,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.3,64.0,8.0,479.8,Direct Sun,Light,180,Double-Layer PPE,3.0,Unacclimatised,28.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0437,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.1,58.6,15.8,326.4,Shaded,Heavy,415,Double-Layer PPE,3.0,Acclimatised,32.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0438,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,34.5,51.2,22.8,671.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0439,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.6,75.1,5.9,942.8,Direct Sun,Heavy,415,Impermeable Suit,10.0,Partial,55.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0440,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.6,78.4,8.3,274.8,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,49.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0441,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,37.6,72.8,12.7,883.7,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,63.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0442,SYNTHETIC_DEV_ONLY,Arid_Desert,13,40.9,24.3,15.6,664.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,42.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0443,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,27.2,65.1,8.5,416.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,28.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0444,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.2,37.0,6.9,407.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,33.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0445,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.8,27.6,14.1,495.6,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,54.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0446,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.6,28.2,12.7,667.4,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,47.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0447,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.9,26.2,17.0,474.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,46.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0448,SYNTHETIC_DEV_ONLY,Arid_Desert,7,29.6,40.3,20.4,139.3,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,29.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0449,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,30.9,58.6,17.1,420.3,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0450,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.6,33.6,11.6,150.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0451,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.9,80.4,19.5,700.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,56.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0452,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.2,34.7,8.6,393.3,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,39.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0453,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.0,32.3,9.7,719.1,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,46.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0454,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.7,59.6,27.8,731.8,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,36.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0455,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.2,68.3,10.8,593.8,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,62.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0456,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.6,35.2,21.1,208.1,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,40.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0457,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.3,60.1,20.0,293.0,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,29.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0458,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.7,30.1,4.7,484.7,Shaded,Heavy,415,Cotton Coveralls,1.0,Acclimatised,35.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0459,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.4,78.2,20.1,40.5,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,26.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0460,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.8,42.1,16.6,43.9,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,31.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0461,SYNTHETIC_DEV_ONLY,Arid_Desert,7,33.5,42.9,10.4,121.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,35.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0462,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.1,29.9,20.5,595.0,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,49.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0463,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.0,73.2,12.7,626.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,56.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0464,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.3,67.1,18.6,559.5,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0465,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,33.3,80.0,16.1,99.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,49.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0466,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.2,33.5,11.4,357.9,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,47.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0467,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.1,33.7,5.4,925.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,47.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0468,SYNTHETIC_DEV_ONLY,Arid_Desert,17,39.4,36.5,13.0,220.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,44.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0469,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.6,31.3,6.2,410.9,Shaded,Moderate,300,Cotton Coveralls,1.0,Partial,47.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0470,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.0,73.7,12.9,49.5,Shaded,Heavy,415,Double-Layer PPE,3.0,Acclimatised,25.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0471,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,28.4,66.5,8.8,518.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,30.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0472,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.5,68.8,21.4,125.7,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,29.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0473,SYNTHETIC_DEV_ONLY,Arid_Desert,11,38.1,36.0,7.4,569.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0474,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.0,85.3,11.9,366.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,46.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0475,SYNTHETIC_DEV_ONLY,Arid_Desert,7,32.4,43.1,14.0,149.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,33.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0476,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.4,35.4,19.3,775.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,46.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0477,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,23.2,76.9,7.3,47.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,23.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0478,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.0,78.5,20.4,593.8,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,51.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0479,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.5,30.0,7.1,580.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,48.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0480,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.6,85.5,17.0,106.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,37.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0481,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,28.4,86.0,11.0,137.4,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0482,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.9,79.0,16.2,156.2,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,55.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0483,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.4,32.9,17.5,332.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,43.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0484,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,21.7,74.0,22.8,33.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,21.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0485,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,32.4,82.8,13.4,422.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,47.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0486,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.7,76.9,22.8,786.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,62.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0487,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.7,79.3,13.3,409.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,64.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0488,SYNTHETIC_DEV_ONLY,Arid_Desert,13,41.4,27.6,6.8,591.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,44.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0489,SYNTHETIC_DEV_ONLY,Arid_Desert,17,40.3,36.8,12.6,197.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,47.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0490,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,28.9,65.1,15.6,565.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,31.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0491,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.7,85.0,19.5,152.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,38.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0492,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.9,60.9,7.5,106.2,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,29.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0493,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.5,50.9,7.1,781.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0494,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,32.6,73.9,5.3,222.2,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,43.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0495,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.0,34.9,6.6,570.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0496,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,37.0,71.8,19.6,678.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,59.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0497,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.2,24.5,16.0,663.4,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,46.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0498,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,24.6,75.5,8.7,41.3,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,25.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0499,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.4,39.4,4.3,145.9,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,30.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0500,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.3,28.3,14.7,481.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,49.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0501,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.0,76.0,17.2,140.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,49.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0502,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.4,62.5,25.6,142.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0503,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.0,29.1,13.8,765.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,48.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0504,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.5,73.7,6.3,429.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,68.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0505,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.5,49.9,6.4,748.4,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,37.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0506,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.2,60.3,22.8,643.8,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,33.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0507,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,29.7,61.9,8.9,452.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0508,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.0,58.8,21.4,680.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,36.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0509,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.4,34.3,5.4,438.9,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,46.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0510,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.3,83.6,10.1,100.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,55.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0511,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.3,69.6,14.5,109.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,23.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0512,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.7,49.1,20.0,597.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,37.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0513,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.6,25.0,6.8,791.1,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,47.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0514,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,34.2,79.3,20.7,587.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,52.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0515,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,28.2,63.5,27.1,392.0,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,30.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0516,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.1,87.2,21.3,32.3,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,33.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0517,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,34.3,53.7,8.1,628.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,40.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0518,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.1,30.2,11.2,613.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0519,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,35.4,81.2,6.8,273.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,59.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0520,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.1,77.3,22.7,526.3,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,59.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0521,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.5,29.3,9.5,301.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,45.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0522,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.4,47.0,21.5,46.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,31.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0523,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.7,81.0,15.9,201.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0524,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,27.2,69.3,10.4,243.7,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,29.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0525,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.3,39.0,9.8,461.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0526,SYNTHETIC_DEV_ONLY,Arid_Desert,11,38.0,33.9,17.9,541.0,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,40.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0527,SYNTHETIC_DEV_ONLY,Arid_Desert,9,35.8,32.8,17.1,309.5,Partial Shade,Light,180,Double-Layer PPE,3.0,Unacclimatised,36.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0528,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.3,93.0,10.8,41.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0529,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.8,63.8,22.1,106.5,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,29.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0530,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.6,70.6,10.4,45.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,22.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0531,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,34.8,79.1,17.5,450.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,55.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0532,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.5,59.4,25.1,260.1,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,30.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0533,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,21.8,79.2,12.7,41.5,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,22.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0534,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.7,68.8,17.0,587.9,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,30.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0535,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.8,23.9,10.2,608.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,51.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0536,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.1,57.7,18.6,371.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,36.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0537,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.0,30.9,18.4,450.1,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,41.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0538,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.0,84.7,22.4,117.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,46.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0539,SYNTHETIC_DEV_ONLY,Arid_Desert,17,36.8,30.6,21.5,311.9,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,37.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0540,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.4,60.9,8.9,398.3,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,28.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0541,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.1,30.4,10.5,558.0,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,45.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0542,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,28.8,60.1,16.4,539.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,30.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0543,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,34.6,77.3,8.9,662.0,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,53.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0544,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.4,72.4,19.7,808.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,66.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0545,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.1,56.0,25.3,581.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0546,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.2,31.4,4.7,606.8,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,53.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0547,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.8,80.0,13.0,135.0,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,55.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0548,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.1,55.8,10.0,799.8,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0549,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,27.6,90.9,18.5,35.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,33.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0550,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.5,66.3,8.0,140.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,29.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0551,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,34.5,54.5,14.4,577.3,Shaded,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,41.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0552,SYNTHETIC_DEV_ONLY,Arid_Desert,8,32.0,40.3,11.6,233.3,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0553,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.1,38.9,4.2,384.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0554,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.9,28.1,12.0,537.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,48.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0555,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.4,37.6,10.3,34.7,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,27.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0556,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.1,46.9,6.9,37.4,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,28.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0557,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.2,27.1,4.6,866.1,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,48.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0558,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.1,68.6,21.3,114.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,24.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0559,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.8,44.9,13.5,103.3,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,32.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0560,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.2,73.7,15.0,948.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,57.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0561,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.4,61.6,25.4,336.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,36.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0562,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.3,67.5,23.6,158.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,29.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0563,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.3,43.9,8.6,33.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,30.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0564,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.5,63.5,19.6,498.8,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,32.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0565,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.1,74.6,14.1,815.0,Shaded,Heavy,415,Double-Layer PPE,3.0,Acclimatised,66.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0566,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,32.8,78.2,15.7,277.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,46.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0567,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.9,85.4,5.6,157.3,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,46.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0568,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.4,74.8,21.5,117.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,27.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0569,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.2,71.2,15.0,651.3,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,64.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0570,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,36.1,70.6,14.5,547.4,Shaded,Heavy,415,Double-Layer PPE,3.0,Acclimatised,54.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0571,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.3,81.2,23.7,258.3,Shaded,Light,180,Cotton Coveralls,1.0,Acclimatised,46.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0572,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.5,51.1,7.0,745.7,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0573,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.4,62.1,18.7,116.8,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0574,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,31.2,63.0,12.0,537.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,36.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0575,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.3,59.0,26.8,732.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,33.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0576,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.8,67.1,13.9,693.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,59.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0577,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,34.3,57.0,21.2,499.5,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,41.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0578,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.9,68.7,22.6,126.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,32.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0579,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.2,58.2,11.1,334.5,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0580,SYNTHETIC_DEV_ONLY,Arid_Desert,17,40.3,30.7,19.5,235.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,44.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0581,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.3,83.7,15.9,257.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0582,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.1,72.6,14.8,122.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,26.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0583,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.5,34.3,11.8,785.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0584,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,29.7,62.8,18.6,382.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0585,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.4,84.2,16.4,278.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,40.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0586,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.4,36.5,14.5,143.5,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,29.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0587,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.2,75.0,8.9,905.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,58.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0588,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.5,76.4,6.7,197.0,Shaded,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,60.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0589,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.2,37.1,4.0,658.9,Shaded,Light,180,Double-Layer PPE,3.0,Unacclimatised,47.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0590,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.2,29.4,9.7,726.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,45.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0591,SYNTHETIC_DEV_ONLY,Arid_Desert,9,35.3,39.7,10.5,369.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,37.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0592,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.2,78.8,20.5,51.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,22.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0593,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.2,84.7,16.8,125.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,56.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0594,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,34.9,73.1,18.9,563.8,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,51.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0595,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.1,27.2,14.4,624.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,45.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0596,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.9,73.4,16.6,676.7,Partial Shade,Heavy,415,Impermeable Suit,10.0,Acclimatised,60.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0597,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,35.2,51.1,7.2,593.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,41.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0598,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.4,59.8,27.5,231.5,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Partial,31.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0599,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.1,59.6,16.4,108.2,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,31.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0600,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,35.2,73.2,21.2,688.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,53.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0601,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.3,76.4,22.3,137.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,25.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0602,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.4,88.8,11.5,206.2,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0603,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,33.0,82.0,18.8,108.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,49.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0604,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.4,41.0,9.4,46.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,28.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0605,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,35.9,73.5,13.3,692.5,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,56.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0606,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.0,75.3,13.8,48.4,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,22.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0607,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,31.8,81.9,12.4,144.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,44.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0608,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.8,66.2,12.9,493.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,36.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0609,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.2,27.6,9.1,328.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,42.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0610,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.8,30.6,6.2,598.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,49.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0611,SYNTHETIC_DEV_ONLY,Arid_Desert,7,32.3,37.6,12.4,154.5,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Partial,32.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0612,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.9,61.6,23.2,114.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,33.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0613,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.9,85.1,22.6,269.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,42.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0614,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.8,78.8,13.4,340.9,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,46.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0615,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,30.5,86.5,17.2,50.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,41.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0616,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,34.9,75.2,19.6,507.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,53.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0617,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,25.5,71.3,24.0,381.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,26.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0618,SYNTHETIC_DEV_ONLY,Arid_Desert,16,42.4,31.9,10.6,448.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,49.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0619,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.5,42.8,15.9,232.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,35.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0620,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.2,27.3,4.6,298.6,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,42.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0621,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.6,58.8,24.4,375.3,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0622,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,23.2,72.1,20.4,42.1,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,23.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0623,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.6,41.9,4.3,49.6,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,30.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0624,SYNTHETIC_DEV_ONLY,Arid_Desert,16,38.6,28.5,18.3,376.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0625,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.6,29.7,5.1,661.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,48.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0626,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,32.9,54.0,27.2,443.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,37.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0627,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.5,36.3,14.0,124.5,Shaded,Light,180,Standard Work Clothes,0.0,Partial,38.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0628,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,32.2,52.3,25.4,411.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,35.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0629,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.5,78.5,14.0,633.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,62.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0630,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.0,29.5,16.9,539.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,49.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0631,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.5,36.5,5.7,359.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,33.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0632,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.2,54.0,8.5,321.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0633,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.3,39.9,11.8,38.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,30.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0634,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,24.8,64.8,17.3,204.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,25.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0635,SYNTHETIC_DEV_ONLY,Arid_Desert,17,39.3,30.6,18.0,235.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,42.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0636,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.4,39.9,20.0,106.7,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,31.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0637,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.4,76.6,10.1,236.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,48.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0638,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.5,75.8,9.2,694.8,Direct Sun,Heavy,415,Impermeable Suit,10.0,Unacclimatised,60.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0639,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,35.4,48.9,24.9,637.5,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0640,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.3,36.1,8.5,248.4,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,42.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0641,SYNTHETIC_DEV_ONLY,Arid_Desert,12,42.3,25.9,12.5,866.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,45.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0642,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.7,69.7,18.3,98.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,25.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0643,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.0,73.9,9.6,125.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,23.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0644,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.3,35.3,10.7,252.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,42.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0645,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,36.1,70.0,10.1,775.3,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,54.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0646,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.3,78.1,22.3,239.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,61.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0647,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.3,78.6,6.3,703.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,48.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0648,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.3,78.8,23.2,221.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,61.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0649,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.1,54.0,14.2,375.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0650,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,28.6,62.7,20.8,559.2,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,30.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0651,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.1,36.9,21.2,102.6,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,30.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0652,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.8,21.8,11.5,695.8,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,49.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0653,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.8,70.6,25.2,36.4,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,23.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0654,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.5,58.4,20.6,389.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0655,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.3,82.5,12.1,230.8,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,46.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0656,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.9,30.6,9.1,626.8,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Partial,51.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0657,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.5,41.2,14.3,373.8,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,34.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0658,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.2,77.5,23.5,650.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,47.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0659,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.9,25.1,21.5,785.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,48.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0660,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,35.4,81.1,7.8,132.1,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,59.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0661,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,27.5,90.5,10.9,39.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0662,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.2,58.8,23.2,432.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0663,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.8,71.2,16.8,134.4,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,28.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0664,SYNTHETIC_DEV_ONLY,Arid_Desert,17,40.1,31.1,10.7,230.3,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,43.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0665,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.7,54.9,15.7,647.3,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,39.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0666,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.0,52.8,16.4,601.3,Shaded,Light,180,Double-Layer PPE,3.0,Acclimatised,33.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0667,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,28.1,89.0,10.2,108.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,34.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0668,SYNTHETIC_DEV_ONLY,Arid_Desert,12,39.6,30.4,18.8,697.3,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,42.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0669,SYNTHETIC_DEV_ONLY,Arid_Desert,18,34.9,31.9,21.2,148.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,34.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0670,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.8,30.0,4.5,864.7,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,51.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0671,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,36.6,70.7,18.0,627.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,57.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0672,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,31.5,81.6,13.8,279.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,43.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0673,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.1,90.3,22.8,41.9,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0674,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.3,24.8,19.2,731.2,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,46.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0675,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,31.4,56.4,17.4,602.5,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,34.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0676,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.3,41.5,18.3,263.4,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Partial,34.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0677,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.0,63.2,26.2,105.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0678,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.4,89.1,16.4,288.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,50.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0679,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.6,38.2,16.4,349.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0680,SYNTHETIC_DEV_ONLY,Arid_Desert,7,29.6,39.9,11.8,109.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,29.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0681,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.0,32.3,4.2,415.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,35.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0682,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.8,26.4,19.2,464.4,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,41.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0683,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.7,56.5,8.2,531.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,35.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0684,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.0,39.0,5.8,110.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,40.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0685,SYNTHETIC_DEV_ONLY,Arid_Desert,13,42.9,24.6,19.0,943.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,46.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0686,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.9,87.8,14.4,119.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0687,SYNTHETIC_DEV_ONLY,Arid_Desert,12,39.6,31.5,9.6,941.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,43.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0688,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,33.7,86.7,20.2,463.9,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,54.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0689,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.2,32.0,5.5,639.9,Direct Sun,Heavy,415,Impermeable Suit,10.0,Partial,44.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0690,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.9,37.1,7.6,148.9,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,30.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0691,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.3,81.2,10.2,145.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,54.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0692,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.9,69.6,13.6,632.2,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,57.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0693,SYNTHETIC_DEV_ONLY,Arid_Desert,17,36.8,28.1,16.2,313.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,36.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0694,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.9,73.9,17.4,127.7,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,26.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0695,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.4,74.3,15.4,777.2,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,63.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0696,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.0,77.4,5.7,543.3,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,59.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0697,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.4,84.1,19.5,264.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,40.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0698,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,39.4,70.8,12.4,639.2,Shaded,Heavy,415,Cotton Coveralls,1.0,Partial,69.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0699,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,32.8,78.9,7.4,600.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,46.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0700,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,34.1,74.0,11.8,715.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,49.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0701,SYNTHETIC_DEV_ONLY,Arid_Desert,17,36.9,30.4,10.1,198.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,37.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0702,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.5,60.5,18.9,944.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,33.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0703,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.8,84.7,14.4,146.9,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0704,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.3,86.3,20.0,446.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,48.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0705,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.6,59.7,27.1,847.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0706,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.4,54.2,7.7,886.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,36.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0707,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.0,31.7,12.2,864.2,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,43.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0708,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.2,30.1,18.8,618.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,47.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0709,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,37.8,68.8,8.8,503.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,60.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0710,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.0,78.9,6.2,661.7,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,55.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0711,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,27.1,62.9,10.2,338.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,28.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0712,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,37.3,72.6,10.2,299.3,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,61.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0713,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.6,27.6,19.5,206.1,Partial Shade,Light,180,Double-Layer PPE,3.0,Acclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0714,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.4,71.5,22.9,425.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,56.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0715,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.7,27.4,18.0,648.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,51.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0716,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,35.9,80.3,20.3,714.3,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,60.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0717,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.5,76.8,6.1,781.0,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,61.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0718,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,29.4,70.5,26.6,359.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0719,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.0,76.6,26.7,45.4,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,25.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0720,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.6,64.4,8.7,300.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,32.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0721,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,31.8,83.6,9.5,442.8,Shaded,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,45.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0722,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.6,56.2,7.8,870.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,37.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0723,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.9,61.7,24.1,840.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,39.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0724,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.4,63.2,22.8,273.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,32.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0725,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.8,80.9,6.6,322.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,47.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0726,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.6,56.7,16.5,854.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,37.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0727,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,30.7,81.5,12.5,362.3,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,40.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0728,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.8,55.8,8.0,377.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,35.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0729,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.4,68.6,9.7,528.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,29.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0730,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,35.7,72.8,8.9,465.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,54.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0731,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.9,31.5,21.9,690.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,47.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0732,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.8,31.7,12.1,451.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0733,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.5,31.4,7.8,605.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,44.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0734,SYNTHETIC_DEV_ONLY,Arid_Desert,6,29.0,39.3,20.3,51.4,Shaded,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,28.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0735,SYNTHETIC_DEV_ONLY,Arid_Desert,10,36.9,33.1,21.6,553.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,38.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0736,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.0,25.0,12.4,517.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,48.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0737,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.3,42.9,9.1,239.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,34.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0738,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.3,74.7,11.0,789.9,Partial Shade,Light,180,Cotton Coveralls,1.0,Unacclimatised,63.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0739,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.6,60.9,7.2,109.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,30.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0740,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.7,94.9,15.7,40.8,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,37.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0741,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.5,33.0,7.0,386.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,37.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0742,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.1,23.4,20.6,564.2,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,49.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0743,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,29.9,57.2,26.4,313.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,32.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0744,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.5,60.3,19.1,590.1,Shaded,Heavy,415,Cotton Coveralls,1.0,Acclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0745,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.7,64.2,8.8,300.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0746,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.8,25.4,11.2,543.7,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,52.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0747,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.5,28.3,17.5,824.7,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,45.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0748,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.1,74.2,6.8,360.5,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,57.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0749,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,32.4,58.3,23.8,540.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0750,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,34.6,77.4,7.9,383.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,53.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0751,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.8,30.8,6.3,152.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,37.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0752,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.6,72.4,17.2,122.9,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,27.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0753,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.2,73.2,7.2,551.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,53.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0754,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.8,78.8,13.6,276.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,50.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0755,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.8,38.7,14.9,451.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0756,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.9,37.8,11.3,275.3,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,34.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0757,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.9,65.9,20.9,732.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,36.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0758,SYNTHETIC_DEV_ONLY,Arid_Desert,17,40.5,36.0,7.8,274.2,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,47.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0759,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,25.8,69.4,9.3,370.3,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,26.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0760,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,34.9,72.7,9.6,694.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,51.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0761,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.8,60.4,16.9,265.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0762,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.6,60.1,25.9,601.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,41.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0763,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,36.3,74.7,12.9,632.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,58.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0764,SYNTHETIC_DEV_ONLY,Arid_Desert,8,32.4,35.1,10.2,224.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,32.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0765,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.3,62.3,21.9,364.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,36.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0766,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,35.3,77.0,8.9,139.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,55.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0767,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.1,54.9,27.9,697.9,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,33.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0768,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,35.3,74.7,21.3,641.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,54.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0769,SYNTHETIC_DEV_ONLY,Arid_Desert,14,42.9,24.2,10.1,597.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,45.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0770,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,34.4,49.0,7.1,775.3,Partial Shade,Light,180,Impermeable Suit,10.0,Partial,38.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0771,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.2,60.0,18.4,128.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Unacclimatised,33.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0772,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.8,31.8,13.1,284.4,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0773,SYNTHETIC_DEV_ONLY,Arid_Desert,9,34.8,35.4,17.8,338.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0774,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,35.4,77.1,17.0,564.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,56.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0775,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,37.4,79.5,23.1,774.8,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,67.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0776,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.9,59.7,13.4,122.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,30.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0777,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.0,59.2,27.5,471.3,Partial Shade,Heavy,415,Impermeable Suit,10.0,Acclimatised,32.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0778,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.3,59.3,22.3,305.7,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Partial,33.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0779,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.3,33.8,20.0,271.3,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,41.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0780,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.5,62.3,7.9,782.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0781,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.7,64.1,12.9,474.2,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,29.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0782,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.8,66.7,22.0,630.1,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,29.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0783,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,28.6,63.8,26.7,625.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,30.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0784,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.0,59.7,19.8,520.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,39.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0785,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.4,57.9,17.4,451.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0786,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,28.6,86.9,12.8,103.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,35.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0787,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,35.8,76.4,14.9,365.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,57.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0788,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.6,54.9,9.6,771.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,39.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0789,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.7,71.8,6.7,107.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,26.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0790,SYNTHETIC_DEV_ONLY,Arid_Desert,11,38.9,27.8,6.8,602.0,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,40.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0791,SYNTHETIC_DEV_ONLY,Arid_Desert,8,34.4,37.4,20.9,232.8,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,35.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0792,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.4,30.3,11.5,662.8,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,50.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0793,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.2,52.1,20.0,575.7,Partial Shade,Light,180,Double-Layer PPE,3.0,Acclimatised,33.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0794,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.9,57.4,25.8,355.3,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Partial,36.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0795,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.4,74.3,18.6,146.0,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,27.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0796,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.9,36.6,17.6,467.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0797,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.7,48.2,23.3,564.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,35.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0798,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.7,56.7,25.0,497.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,31.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0799,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,31.8,85.2,15.3,460.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,45.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0800,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,24.4,74.1,10.0,282.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,24.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0801,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.0,83.7,7.3,440.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0802,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,33.2,56.2,13.0,788.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0803,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.1,35.2,5.8,576.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,39.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0804,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.4,33.3,6.6,391.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,45.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0805,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,30.9,58.9,27.1,812.6,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0806,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.8,83.8,12.2,476.8,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,53.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0807,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.8,28.1,5.6,280.2,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,40.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0808,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.8,87.4,11.0,417.4,Direct Sun,Moderate,300,Impermeable Suit,10.0,Partial,51.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0809,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,33.0,81.0,9.0,467.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,48.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0810,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,30.7,50.8,9.8,789.1,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,32.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0811,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,29.7,53.8,24.3,415.5,Partial Shade,Moderate,300,Impermeable Suit,10.0,Acclimatised,31.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0812,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.6,64.6,23.9,786.7,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,33.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0813,SYNTHETIC_DEV_ONLY,Arid_Desert,17,36.7,30.2,20.6,239.2,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,37.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0814,SYNTHETIC_DEV_ONLY,Arid_Desert,9,37.0,40.9,4.7,383.2,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0815,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,29.8,56.3,17.0,649.7,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,31.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0816,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,24.5,65.8,7.4,227.3,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,24.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0817,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,33.7,78.0,23.4,416.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,49.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0818,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.4,77.1,21.2,352.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,60.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0819,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.3,75.7,21.8,669.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,59.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0820,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,31.7,86.6,20.3,473.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,46.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0821,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.7,34.3,15.3,311.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0822,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,32.4,80.1,23.2,592.8,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,45.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0823,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,32.5,51.7,15.8,422.1,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,35.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0824,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.0,67.9,23.7,101.3,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,26.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0825,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.8,73.8,8.1,46.6,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,23.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0826,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.6,74.8,16.8,624.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,55.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0827,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.6,69.2,16.3,408.3,Partial Shade,Light,180,Double-Layer PPE,3.0,Acclimatised,52.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0828,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,28.2,63.8,19.7,436.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,30.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0829,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,39.8,73.3,10.9,756.9,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,74.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0830,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.5,78.1,17.5,533.6,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,62.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0831,SYNTHETIC_DEV_ONLY,Arid_Desert,9,35.6,33.2,5.2,328.3,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,36.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0832,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,37.1,71.5,10.7,471.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,59.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0833,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,28.3,66.4,10.7,381.0,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,30.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0834,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.5,80.3,5.2,239.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,46.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0835,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.2,68.8,10.4,115.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,30.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0836,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,26.2,62.0,24.5,458.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,26.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0837,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.4,30.4,8.3,734.1,Partial Shade,Heavy,415,Impermeable Suit,10.0,Unacclimatised,44.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0838,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,32.8,74.4,22.6,291.9,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,44.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0839,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,34.7,71.0,16.7,328.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,49.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0840,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.6,89.9,21.8,221.2,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,51.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0841,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.6,30.4,17.5,602.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,51.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0842,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.6,55.7,11.9,733.1,Shaded,Heavy,415,Cotton Coveralls,1.0,Acclimatised,39.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0843,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.7,27.5,9.5,909.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,49.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0844,SYNTHETIC_DEV_ONLY,Arid_Desert,10,36.6,32.8,14.5,504.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0845,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,33.4,78.1,5.5,124.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,48.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0846,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,34.2,48.8,12.1,558.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0847,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.7,28.5,18.7,417.7,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0848,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.3,58.9,22.9,230.0,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,33.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0849,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,23.5,75.1,22.7,34.8,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,23.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0850,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.3,27.1,12.4,735.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,50.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0851,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.2,58.0,18.3,723.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,32.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0852,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.1,78.9,9.3,123.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,52.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0853,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.4,32.7,6.8,621.8,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,52.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0854,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,33.3,55.5,14.6,781.4,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0855,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.2,60.0,18.2,399.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,28.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0856,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,32.3,78.3,15.0,501.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,44.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0857,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,34.4,71.7,15.2,761.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,49.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0858,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,35.2,74.6,15.9,233.4,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,53.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0859,SYNTHETIC_DEV_ONLY,Arid_Desert,8,33.1,41.4,14.9,225.8,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,34.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0860,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,24.5,72.9,25.4,40.8,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,24.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0861,SYNTHETIC_DEV_ONLY,Arid_Desert,12,39.4,34.4,17.2,753.7,Shaded,Light,180,Cotton Coveralls,1.0,Acclimatised,43.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0862,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.6,78.7,12.0,44.2,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,23.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0863,SYNTHETIC_DEV_ONLY,Arid_Desert,13,41.9,31.1,6.2,721.4,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,47.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0864,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.2,85.2,13.8,204.8,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0865,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,31.9,77.9,7.2,459.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,43.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0866,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.6,28.7,11.9,632.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,52.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0867,SYNTHETIC_DEV_ONLY,Arid_Desert,8,32.5,38.5,11.0,205.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,32.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0868,SYNTHETIC_DEV_ONLY,Arid_Desert,9,35.9,40.2,13.6,374.0,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Partial,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0869,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,33.0,57.4,12.8,303.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,38.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0870,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,31.1,77.9,5.5,296.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,40.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0871,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.2,35.9,17.0,100.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,42.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0872,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,29.2,65.7,15.4,336.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0873,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.5,89.6,6.3,47.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,35.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0874,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,34.5,80.4,23.8,563.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,54.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0875,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,32.0,63.2,20.9,783.2,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,38.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0876,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,32.0,62.9,7.5,495.3,Shaded,Moderate,300,Standard Work Clothes,0.0,Partial,38.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0877,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.3,31.5,8.2,675.9,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,53.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0878,SYNTHETIC_DEV_ONLY,Arid_Desert,15,40.5,24.9,13.0,440.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,41.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0879,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.7,54.0,12.1,820.9,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,39.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0880,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,31.5,83.8,11.3,112.6,Direct Sun,Heavy,415,Impermeable Suit,10.0,Unacclimatised,44.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0881,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.0,65.0,17.5,218.1,Partial Shade,Light,180,Double-Layer PPE,3.0,Acclimatised,31.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0882,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.2,38.4,7.7,33.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,29.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0883,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.9,58.0,11.4,651.8,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,36.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0884,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.3,34.1,21.1,478.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,41.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0885,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.4,61.7,23.5,595.2,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,38.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0886,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,32.6,55.3,11.7,629.8,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,37.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0887,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.0,82.1,22.4,196.5,Shaded,Heavy,415,Cotton Coveralls,1.0,Acclimatised,45.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0888,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,37.6,74.3,14.3,820.0,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,64.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0889,SYNTHETIC_DEV_ONLY,Arid_Desert,12,42.2,27.1,17.7,934.3,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,46.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0890,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.6,56.8,14.5,247.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,31.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0891,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.8,63.2,20.2,227.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0892,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.8,53.6,23.0,410.6,Shaded,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,36.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0893,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.6,30.4,7.0,618.7,Partial Shade,Heavy,415,Impermeable Suit,10.0,Partial,56.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0894,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,36.1,72.3,21.7,567.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,56.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0895,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.8,38.6,11.2,466.3,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,42.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0896,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.5,60.0,22.1,649.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0897,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.7,75.4,10.1,101.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,25.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0898,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,37.4,74.4,21.5,648.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,63.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0899,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.2,28.4,17.7,394.3,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,44.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0900,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.3,43.0,10.8,129.4,Shaded,Moderate,300,Double-Layer PPE,3.0,Acclimatised,30.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0901,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,36.6,71.9,21.9,633.1,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,57.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0902,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.1,35.4,4.1,752.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,46.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0903,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.6,66.5,11.5,501.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Partial,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0904,SYNTHETIC_DEV_ONLY,Arid_Desert,16,42.3,33.6,4.3,359.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0905,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.3,56.9,7.8,742.8,Shaded,Moderate,300,Impermeable Suit,10.0,Unacclimatised,36.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0906,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.2,33.4,16.8,300.9,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,41.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0907,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.2,39.3,21.8,504.6,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,43.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0908,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.7,40.7,16.6,313.1,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,35.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0909,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.6,82.6,17.7,155.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,47.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0910,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.1,57.7,25.2,925.2,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0911,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,31.0,60.1,20.1,263.8,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,34.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0912,SYNTHETIC_DEV_ONLY,Arid_Desert,7,29.8,42.5,20.9,142.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,29.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0913,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,37.8,71.3,16.2,437.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,62.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0914,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.3,65.6,19.0,104.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,29.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0915,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.3,82.3,16.4,320.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,46.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0916,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.6,66.2,21.5,253.7,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,31.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0917,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.2,37.6,7.8,142.2,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0918,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.1,26.5,18.7,918.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,47.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0919,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,34.7,58.3,14.6,779.0,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Partial,43.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0920,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,29.8,56.7,23.4,901.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,31.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0921,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.0,69.3,25.7,221.3,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,26.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0922,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.1,58.6,24.9,482.8,Shaded,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,34.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0923,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.5,29.2,4.9,785.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,43.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0924,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.4,54.7,14.7,697.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,32.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0925,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.5,59.9,16.2,147.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,31.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0926,SYNTHETIC_DEV_ONLY,Arid_Desert,7,29.8,40.0,16.0,128.7,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,29.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0927,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.5,62.2,14.4,316.6,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,30.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0928,SYNTHETIC_DEV_ONLY,Arid_Desert,17,40.3,35.3,7.3,294.0,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Partial,46.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0929,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.0,59.1,17.9,884.3,Partial Shade,Light,180,Impermeable Suit,10.0,Unacclimatised,34.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0930,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.0,23.6,12.1,467.8,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,45.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0931,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.2,59.4,27.6,514.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,33.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0932,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.6,70.5,26.8,49.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,22.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0933,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.2,66.1,13.7,652.3,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,34.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0934,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.6,39.8,7.9,318.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0935,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,29.7,56.0,14.4,915.0,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,31.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0936,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.3,65.2,22.1,316.1,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,26.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0937,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,34.4,52.2,9.4,789.3,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,40.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0938,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.2,89.4,12.7,117.9,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,41.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0939,SYNTHETIC_DEV_ONLY,Arid_Desert,10,34.9,33.1,21.4,483.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,35.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0940,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.1,73.1,15.1,561.0,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,65.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0941,SYNTHETIC_DEV_ONLY,Arid_Desert,8,32.5,40.7,7.3,293.2,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,33.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0942,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,37.2,70.7,18.0,846.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,59.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0943,SYNTHETIC_DEV_ONLY,Arid_Desert,17,39.2,31.1,18.0,277.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,42.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0944,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.1,75.3,14.9,706.6,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,62.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0945,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.8,79.0,17.1,615.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,64.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0946,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.0,63.9,25.2,624.1,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,31.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0947,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.7,72.5,15.1,527.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,67.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0948,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,32.2,61.0,11.4,855.4,Shaded,Heavy,415,Cotton Coveralls,1.0,Acclimatised,37.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0949,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,31.9,89.0,14.9,223.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,48.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0950,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.4,71.9,7.2,918.7,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,57.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0951,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.4,78.0,5.0,544.3,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,48.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0952,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.3,78.9,24.7,33.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,25.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0953,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.2,29.2,10.4,520.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Unacclimatised,43.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0954,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.7,82.7,19.6,113.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,44.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0955,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.2,22.7,11.9,743.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,49.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0956,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,25.9,64.6,8.9,370.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,26.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0957,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,37.7,71.8,14.3,383.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Partial,62.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0958,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.9,73.2,20.7,529.6,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,69.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0959,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.6,29.8,18.9,123.9,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,38.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0960,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.1,85.1,7.9,128.8,Direct Sun,Light,180,Double-Layer PPE,3.0,Unacclimatised,43.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0961,SYNTHETIC_DEV_ONLY,Arid_Desert,16,41.7,27.4,16.7,440.5,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,45.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0962,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.9,55.8,8.9,300.9,Shaded,Light,180,Standard Work Clothes,0.0,Partial,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0963,SYNTHETIC_DEV_ONLY,Arid_Desert,6,29.2,42.2,16.6,51.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,29.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0964,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.8,72.7,12.2,38.7,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,23.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0965,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.3,40.2,9.1,37.3,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,30.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0966,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,33.8,73.9,5.3,656.4,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,48.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0967,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.2,65.0,11.2,114.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,32.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0968,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.2,56.6,26.1,549.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0969,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,32.1,58.0,27.8,440.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,36.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0970,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.4,66.6,24.6,527.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,35.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0971,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,30.0,87.8,23.1,145.7,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0972,SYNTHETIC_DEV_ONLY,Arid_Desert,15,40.5,33.2,7.4,588.5,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,45.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0973,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.2,27.4,18.0,733.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,48.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0974,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,28.1,65.5,17.3,256.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,30.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0975,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.0,60.7,7.0,449.5,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,31.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0976,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.3,29.8,21.6,630.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,39.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0977,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.4,65.7,25.4,569.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,32.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0978,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,24.9,72.2,27.2,35.3,Shaded,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,25.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0979,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,25.8,74.1,26.8,113.5,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,26.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0980,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.7,33.2,18.5,717.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,40.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0981,SYNTHETIC_DEV_ONLY,Arid_Desert,13,40.6,25.3,7.3,900.0,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,42.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0982,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,28.1,93.9,20.5,45.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,35.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0983,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,29.8,58.8,22.0,880.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,32.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0984,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.2,38.6,6.4,144.4,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Partial,43.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0985,SYNTHETIC_DEV_ONLY,Arid_Desert,18,35.3,36.7,10.1,140.7,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,36.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0986,SYNTHETIC_DEV_ONLY,Arid_Desert,10,36.2,30.8,5.0,558.9,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,36.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0987,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.2,67.9,15.1,392.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,29.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0988,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,27.7,67.8,14.5,605.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,29.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0989,SYNTHETIC_DEV_ONLY,Arid_Desert,7,33.3,37.9,5.4,118.1,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,33.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0990,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.5,31.4,16.2,642.4,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,44.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0991,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.5,35.9,20.8,587.6,Partial Shade,Light,180,Cotton Coveralls,1.0,Unacclimatised,42.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0992,SYNTHETIC_DEV_ONLY,Arid_Desert,18,37.5,32.5,11.0,141.5,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,39.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0993,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.7,73.9,23.9,217.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,47.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0994,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.0,71.5,20.2,549.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,63.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0995,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.1,68.1,6.6,705.6,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,61.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0996,SYNTHETIC_DEV_ONLY,Arid_Desert,9,34.5,33.3,19.3,359.6,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,34.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0997,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.0,81.6,20.6,578.9,Direct Sun,Heavy,415,Impermeable Suit,10.0,Unacclimatised,62.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0998,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.4,31.8,6.5,468.1,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Partial,37.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-0999,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,32.8,74.0,16.1,633.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,44.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1000,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.4,36.9,18.6,321.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1001,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.5,71.5,19.8,839.6,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,57.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1002,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.5,60.6,14.7,123.5,Shaded,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,28.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1003,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.2,50.3,26.5,572.0,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,36.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1004,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.9,27.6,7.3,857.9,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,43.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1005,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,36.3,78.8,8.1,439.3,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,61.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1006,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.0,71.5,9.6,431.3,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,63.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1007,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.5,84.2,5.6,342.7,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,48.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1008,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,27.1,85.9,10.9,51.1,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,30.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1009,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,34.0,74.3,17.8,236.0,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,49.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1010,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.0,40.8,14.6,48.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,29.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1011,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,26.7,69.6,10.7,139.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,28.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1012,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.5,61.5,22.9,250.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,34.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1013,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,30.5,92.7,12.4,35.9,Partial Shade,Light,180,Impermeable Suit,10.0,Acclimatised,43.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1014,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.3,84.0,21.5,131.0,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,43.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1015,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.5,32.1,10.5,413.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,35.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1016,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,35.0,81.9,7.7,105.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,57.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1017,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.5,69.4,12.0,595.8,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,64.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1018,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,35.0,85.3,5.8,627.8,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,60.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1019,SYNTHETIC_DEV_ONLY,Arid_Desert,7,30.7,36.7,11.2,102.4,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,30.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1020,SYNTHETIC_DEV_ONLY,Humid_Subtropical,16,35.9,78.7,7.1,326.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,59.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1021,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.3,92.6,14.2,140.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1022,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,31.7,83.4,5.6,268.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,44.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1023,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.5,37.2,17.7,40.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,27.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1024,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,29.2,89.7,21.6,129.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,37.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1025,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,36.4,75.9,8.8,774.0,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,60.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1026,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.8,60.4,14.6,591.6,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,34.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1027,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.3,57.4,24.1,569.1,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1028,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,31.2,83.4,20.0,277.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,42.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1029,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.2,35.1,5.8,333.6,Shaded,Moderate,300,Cotton Coveralls,1.0,Partial,46.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1030,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.3,55.6,10.2,833.9,Shaded,Moderate,300,Double-Layer PPE,3.0,Acclimatised,32.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1031,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,39.3,67.0,14.5,791.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,65.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1032,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,28.1,68.3,16.1,120.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,30.6,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1033,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.8,62.6,21.4,309.1,Shaded,Light,180,Impermeable Suit,10.0,Unacclimatised,35.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1034,SYNTHETIC_DEV_ONLY,Arid_Desert,7,32.1,41.2,11.4,127.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,32.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1035,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,26.9,61.9,15.3,111.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,28.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1036,SYNTHETIC_DEV_ONLY,Arid_Desert,11,40.5,36.5,11.4,737.4,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,47.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1037,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.1,30.4,8.8,742.8,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,49.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1038,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,27.0,86.5,12.1,47.9,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,30.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1039,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,30.4,63.2,10.2,821.2,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,34.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1040,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.3,82.0,14.8,248.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,50.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1041,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.0,78.0,15.5,155.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,51.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1042,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,24.3,71.6,26.3,205.5,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,24.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1043,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,32.5,55.4,20.4,334.1,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,36.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1044,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.5,75.9,6.6,106.7,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Acclimatised,44.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1045,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.3,70.1,25.7,103.6,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,23.5,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1046,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.4,27.7,12.8,814.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,48.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1047,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,32.1,78.4,22.2,137.8,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,44.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1048,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,38.8,74.2,5.1,776.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,70.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1049,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.0,23.1,19.6,524.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,47.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1050,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,25.3,69.3,27.0,238.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,25.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1051,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,39.8,75.0,9.8,549.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,76.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1052,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.9,62.1,23.5,155.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,33.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1053,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.3,72.0,8.8,477.1,Shaded,Light,180,Standard Work Clothes,0.0,Unacclimatised,52.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1054,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.1,61.9,24.2,547.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,31.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1055,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,36.9,74.1,6.4,825.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,60.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1056,SYNTHETIC_DEV_ONLY,Arid_Desert,17,38.0,32.0,18.3,304.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,40.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1057,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.7,42.2,21.0,146.7,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,32.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1058,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,35.8,75.0,5.9,638.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,56.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1059,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.5,27.4,14.4,460.8,Partial Shade,Heavy,415,Impermeable Suit,10.0,Unacclimatised,44.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1060,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.5,84.2,22.0,306.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,48.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1061,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.8,76.1,11.6,205.6,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,49.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1062,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.7,57.2,26.0,893.1,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,37.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1063,SYNTHETIC_DEV_ONLY,Arid_Desert,8,31.7,36.4,16.4,248.6,Direct Sun,Light,180,Cotton Coveralls,1.0,Unacclimatised,31.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1064,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,25.3,78.7,11.7,47.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,25.9,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1065,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.0,61.7,9.7,106.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1066,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.9,60.2,17.5,675.0,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,36.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1067,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,31.6,53.4,12.5,618.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,34.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1068,SYNTHETIC_DEV_ONLY,Arid_Desert,17,36.9,37.1,5.1,197.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1069,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.3,28.7,9.6,619.8,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,49.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1070,SYNTHETIC_DEV_ONLY,Arid_Desert,9,36.7,35.1,12.1,406.3,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,38.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1071,SYNTHETIC_DEV_ONLY,Arid_Desert,16,39.7,34.1,15.7,320.6,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,44.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1072,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.2,84.9,15.1,238.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1073,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.4,30.5,5.0,686.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,44.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1074,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.6,31.1,9.0,538.5,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,35.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1075,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.5,40.2,14.4,337.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,34.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1076,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.0,54.5,22.1,906.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1077,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,29.6,61.9,6.1,436.6,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,32.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1078,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,26.2,68.6,9.7,354.1,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,26.7,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1079,SYNTHETIC_DEV_ONLY,Arid_Desert,8,35.2,42.0,7.1,287.7,Direct Sun,Moderate,300,Impermeable Suit,10.0,Acclimatised,38.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1080,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,32.2,78.2,5.3,417.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,44.3,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1081,SYNTHETIC_DEV_ONLY,Arid_Desert,18,35.2,32.3,17.3,125.3,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1082,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,34.9,71.7,18.5,910.5,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,51.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1083,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,30.7,57.7,15.0,222.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1084,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,32.0,59.8,22.4,219.4,Shaded,Heavy,415,Standard Work Clothes,0.0,Acclimatised,37.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1085,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.6,62.6,27.7,452.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,36.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1086,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,33.2,56.3,10.2,797.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1087,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,30.0,61.9,27.3,128.1,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,33.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1088,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,37.1,69.8,14.2,407.6,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,58.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1089,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,23.1,70.3,15.5,137.8,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,23.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1090,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,33.2,59.1,27.0,423.0,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,39.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1091,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.7,34.0,10.4,587.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,36.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1092,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,33.8,77.1,13.3,603.3,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,49.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1093,SYNTHETIC_DEV_ONLY,Arid_Desert,12,40.6,28.5,5.5,793.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,43.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1094,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,28.6,87.0,11.0,154.4,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,35.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1095,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,35.0,73.7,23.2,740.3,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Partial,52.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1096,SYNTHETIC_DEV_ONLY,Temperate_Summer,14,33.5,54.2,25.8,754.7,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1097,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.5,80.6,20.9,103.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,54.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1098,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,36.8,71.5,6.2,570.6,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Partial,58.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1099,SYNTHETIC_DEV_ONLY,Temperate_Summer,8,26.4,74.2,9.0,304.0,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,27.0,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1100,SYNTHETIC_DEV_ONLY,Arid_Desert,18,36.8,36.2,6.1,98.0,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,39.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1101,SYNTHETIC_DEV_ONLY,Arid_Desert,13,40.3,28.6,11.0,923.1,Direct Sun,Moderate,300,Impermeable Suit,10.0,Unacclimatised,43.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1102,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.1,65.8,24.9,540.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1103,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.4,58.6,21.4,330.2,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Unacclimatised,33.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1104,SYNTHETIC_DEV_ONLY,Humid_Subtropical,11,35.3,76.9,18.3,522.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,55.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1105,SYNTHETIC_DEV_ONLY,Arid_Desert,15,41.8,29.3,4.6,548.9,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,46.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1106,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.7,28.1,4.2,645.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,49.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1107,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.5,55.2,9.3,825.3,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,34.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1108,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.5,78.4,12.5,153.3,Partial Shade,Moderate,300,Impermeable Suit,10.0,Partial,53.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1109,SYNTHETIC_DEV_ONLY,Arid_Desert,15,43.0,28.6,15.9,454.5,Partial Shade,Heavy,415,Impermeable Suit,10.0,Acclimatised,48.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1110,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,29.7,53.8,22.1,671.8,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,31.2,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1111,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.1,36.6,8.3,152.3,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,42.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1112,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.1,38.1,19.2,33.3,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,29.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1113,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.1,31.9,6.4,682.2,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,38.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1114,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,31.1,79.4,20.5,440.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,41.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1115,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.2,32.6,4.1,434.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,32.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1116,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,31.5,55.4,10.6,443.7,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,34.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1117,SYNTHETIC_DEV_ONLY,Arid_Desert,18,35.1,33.6,10.8,102.3,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,35.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1118,SYNTHETIC_DEV_ONLY,Arid_Desert,6,30.1,40.3,8.0,50.3,Shaded,Moderate,300,Standard Work Clothes,0.0,Acclimatised,29.8,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1119,SYNTHETIC_DEV_ONLY,Arid_Desert,10,35.1,35.1,19.4,616.8,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,36.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1120,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.1,32.7,8.7,399.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,49.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1121,SYNTHETIC_DEV_ONLY,Arid_Desert,8,32.1,41.3,9.9,287.3,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,32.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1122,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.5,58.4,6.8,628.7,Shaded,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,40.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1123,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,34.5,53.5,6.9,600.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,40.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1124,SYNTHETIC_DEV_ONLY,Arid_Desert,6,31.4,37.3,18.1,35.7,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Partial,31.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1125,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,30.9,58.4,21.3,743.5,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1126,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,29.5,59.7,26.2,561.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,31.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1127,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,30.9,58.8,25.2,452.3,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,34.3,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1128,SYNTHETIC_DEV_ONLY,Arid_Desert,11,38.0,33.9,8.4,578.2,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Partial,40.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1129,SYNTHETIC_DEV_ONLY,Arid_Desert,10,38.6,31.4,16.7,588.2,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,41.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1130,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,33.7,84.1,9.6,151.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,53.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1131,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.4,77.8,6.5,306.0,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Partial,61.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1132,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.0,43.2,6.6,157.0,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,31.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1133,SYNTHETIC_DEV_ONLY,Arid_Desert,13,43.6,26.2,14.6,696.7,Shaded,Light,180,Standard Work Clothes,0.0,Partial,48.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1134,SYNTHETIC_DEV_ONLY,Humid_Subtropical,6,30.4,88.8,5.8,35.9,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,41.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1135,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.1,31.0,20.4,717.5,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,55.2,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1136,SYNTHETIC_DEV_ONLY,Arid_Desert,11,39.5,33.6,19.6,726.0,Shaded,Light,180,Double-Layer PPE,3.0,Acclimatised,43.8,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1137,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,30.5,63.4,17.8,370.7,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,34.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1138,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,36.6,75.4,22.2,229.9,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,60.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1139,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,28.2,62.9,19.5,479.3,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Partial,30.1,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1140,SYNTHETIC_DEV_ONLY,Arid_Desert,10,37.1,32.5,8.8,435.1,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1141,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,37.4,73.7,12.8,797.7,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Unacclimatised,62.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1142,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,30.2,88.1,9.9,255.7,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,40.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1143,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.5,31.6,16.3,449.7,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,32.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1144,SYNTHETIC_DEV_ONLY,Temperate_Summer,10,30.7,59.2,24.6,596.9,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,34.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1145,SYNTHETIC_DEV_ONLY,Arid_Desert,14,43.8,26.7,8.3,588.2,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,49.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1146,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.3,86.3,11.8,313.6,Shaded,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,37.2,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1147,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,22.2,70.4,26.5,49.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,22.3,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1148,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,29.8,66.8,21.7,154.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,33.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1149,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,35.4,76.2,6.5,154.4,Direct Sun,Heavy,415,Impermeable Suit,10.0,Partial,55.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1150,SYNTHETIC_DEV_ONLY,Temperate_Summer,12,31.6,54.7,25.3,876.8,Partial Shade,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.8,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1151,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,33.7,80.7,9.6,338.0,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,51.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1152,SYNTHETIC_DEV_ONLY,Arid_Desert,17,37.6,34.7,19.8,239.6,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,40.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1153,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,35.8,76.0,9.4,591.7,Shaded,Heavy,415,Standard Work Clothes,0.0,Unacclimatised,57.4,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1154,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.4,56.8,23.5,474.4,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,39.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1155,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.2,58.5,25.8,905.1,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,39.5,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1156,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,33.7,52.0,6.7,744.1,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,38.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1157,SYNTHETIC_DEV_ONLY,Humid_Subtropical,12,35.1,74.6,15.6,845.6,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,53.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1158,SYNTHETIC_DEV_ONLY,Temperate_Summer,6,21.9,79.2,26.9,49.7,Partial Shade,Heavy,415,Double-Layer PPE,3.0,Acclimatised,22.2,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1159,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.1,74.8,19.6,306.5,Shaded,Light,180,Standard Work Clothes,0.0,Acclimatised,46.0,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1160,SYNTHETIC_DEV_ONLY,Temperate_Summer,11,30.8,60.8,13.0,543.3,Partial Shade,Moderate,300,Double-Layer PPE,3.0,Acclimatised,34.6,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1161,SYNTHETIC_DEV_ONLY,Humid_Subtropical,13,36.2,73.8,22.0,797.8,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,57.6,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1162,SYNTHETIC_DEV_ONLY,Arid_Desert,8,31.4,42.6,19.9,284.2,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,31.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1163,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.8,28.6,8.9,622.4,Shaded,Moderate,300,Double-Layer PPE,3.0,Acclimatised,38.7,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1164,SYNTHETIC_DEV_ONLY,Temperate_Summer,18,27.2,61.3,12.1,103.8,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,28.4,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1165,SYNTHETIC_DEV_ONLY,Arid_Desert,14,44.2,23.6,12.8,738.0,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Acclimatised,48.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1166,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.8,59.1,12.5,627.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,38.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1167,SYNTHETIC_DEV_ONLY,Humid_Subtropical,7,31.5,92.5,18.9,105.0,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,47.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1168,SYNTHETIC_DEV_ONLY,Arid_Desert,11,37.3,30.7,12.2,711.8,Partial Shade,Light,180,Cotton Coveralls,1.0,Acclimatised,38.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1169,SYNTHETIC_DEV_ONLY,Arid_Desert,12,38.8,32.5,13.4,656.9,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Partial,41.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1170,SYNTHETIC_DEV_ONLY,Arid_Desert,9,33.6,35.0,21.0,415.8,Direct Sun,Light,180,Standard Work Clothes,0.0,Acclimatised,33.7,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1171,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,32.0,81.7,6.7,516.5,Partial Shade,Light,180,Standard Work Clothes,0.0,Acclimatised,45.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1172,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,31.5,52.5,15.2,455.5,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,34.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1173,SYNTHETIC_DEV_ONLY,Temperate_Summer,16,33.2,62.3,24.5,452.3,Partial Shade,Moderate,300,Cotton Coveralls,1.0,Acclimatised,40.9,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1174,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,37.9,66.7,7.1,755.6,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Acclimatised,59.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1175,SYNTHETIC_DEV_ONLY,Arid_Desert,16,40.1,27.2,21.2,413.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,42.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1176,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.9,81.4,18.1,99.7,Direct Sun,Light,180,Double-Layer PPE,3.0,Partial,57.0,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1177,SYNTHETIC_DEV_ONLY,Arid_Desert,14,45.1,24.2,9.7,608.0,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,50.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1178,SYNTHETIC_DEV_ONLY,Humid_Subtropical,17,33.5,79.3,5.9,250.0,Direct Sun,Light,180,Standard Work Clothes,0.0,Partial,49.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1179,SYNTHETIC_DEV_ONLY,Arid_Desert,15,42.7,24.8,13.7,621.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,45.8,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1180,SYNTHETIC_DEV_ONLY,Humid_Subtropical,18,34.5,76.0,5.9,110.7,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,51.9,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1181,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,26.7,63.4,14.2,368.8,Direct Sun,Light,180,Double-Layer PPE,3.0,Acclimatised,27.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1182,SYNTHETIC_DEV_ONLY,Arid_Desert,18,38.6,30.3,11.2,127.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Partial,40.6,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1183,SYNTHETIC_DEV_ONLY,Temperate_Summer,9,25.6,69.2,23.9,362.4,Direct Sun,Heavy,415,Double-Layer PPE,3.0,Unacclimatised,26.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1184,SYNTHETIC_DEV_ONLY,Arid_Desert,7,31.5,42.1,17.2,99.2,Partial Shade,Heavy,415,Cotton Coveralls,1.0,Acclimatised,31.9,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1185,SYNTHETIC_DEV_ONLY,Temperate_Summer,15,33.9,52.7,19.3,467.3,Direct Sun,Heavy,415,Cotton Coveralls,1.0,Acclimatised,39.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1186,SYNTHETIC_DEV_ONLY,Humid_Subtropical,9,30.7,87.5,15.9,362.1,Direct Sun,Light,180,Impermeable Suit,10.0,Acclimatised,42.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1187,SYNTHETIC_DEV_ONLY,Humid_Subtropical,10,35.1,80.7,9.6,396.2,Direct Sun,Moderate,300,Impermeable Suit,10.0,Partial,57.5,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1188,SYNTHETIC_DEV_ONLY,Temperate_Summer,7,24.7,73.0,6.5,144.5,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Partial,25.1,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1189,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,32.4,89.9,6.8,216.4,Shaded,Moderate,300,Cotton Coveralls,1.0,Acclimatised,50.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1190,SYNTHETIC_DEV_ONLY,Humid_Subtropical,15,38.2,73.4,21.0,575.5,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,66.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1191,SYNTHETIC_DEV_ONLY,Humid_Subtropical,8,29.3,87.1,16.4,301.1,Direct Sun,Light,180,Cotton Coveralls,1.0,Partial,37.4,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1192,SYNTHETIC_DEV_ONLY,Temperate_Summer,13,32.0,57.3,13.1,844.5,Direct Sun,Heavy,415,Impermeable Suit,10.0,Acclimatised,36.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1193,SYNTHETIC_DEV_ONLY,Arid_Desert,12,41.2,29.2,17.6,646.7,Partial Shade,Light,180,Standard Work Clothes,0.0,Unacclimatised,45.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1194,SYNTHETIC_DEV_ONLY,Arid_Desert,6,31.2,42.0,15.3,42.1,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,31.5,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1195,SYNTHETIC_DEV_ONLY,Arid_Desert,12,42.4,32.6,19.8,686.1,Direct Sun,Moderate,300,Cotton Coveralls,1.0,Acclimatised,49.7,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1196,SYNTHETIC_DEV_ONLY,Humid_Subtropical,14,38.7,73.8,23.1,601.9,Partial Shade,Moderate,300,Standard Work Clothes,0.0,Unacclimatised,69.1,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1197,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,32.1,65.5,9.6,282.2,Direct Sun,Moderate,300,Standard Work Clothes,0.0,Acclimatised,39.1,High,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1198,SYNTHETIC_DEV_ONLY,Arid_Desert,6,28.9,38.9,16.5,42.4,Direct Sun,Light,180,Cotton Coveralls,1.0,Acclimatised,28.4,Low,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1199,SYNTHETIC_DEV_ONLY,Arid_Desert,11,39.2,36.2,10.2,494.3,Direct Sun,Moderate,300,Double-Layer PPE,3.0,Unacclimatised,44.3,Extreme,SYNTHETIC_PROXY_NWS_NIOSH
+SYN-1200,SYNTHETIC_DEV_ONLY,Temperate_Summer,17,29.3,62.5,14.9,226.7,Direct Sun,Heavy,415,Standard Work Clothes,0.0,Acclimatised,32.0,Moderate,SYNTHETIC_PROXY_NWS_NIOSH
